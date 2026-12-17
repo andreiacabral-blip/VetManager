@@ -1,21 +1,21 @@
-# No: representa cada cliente armazenado.
-class No: # A classe No cria um nó para armazenar os dados de um cliente.
+
+class No: 
     def __init__(self, nome, cpf, telefone, animal, especie):
         self.nome = nome
         self.cpf = cpf
         self.telefone = telefone
         self.animal = animal
         self.especie = especie
-        self.atendido = False # Se já foi atendido | False: todo cliente começa com o status de não atendido.
-        self.proximo = None # Referência para o próximo nó | - None: inicialmente, o nó não aponta para outro nó.
+        self.atendido = False 
+        self.proximo = None
 
 
-class ListaEncadeada: # controla a lista e suas operações.
+class ListaEncadeada: 
 
     def __init__(self):
-        self.inicio = None # aponta para o primeiro cliente.
-        self.fim = None # aponta para o último cliente.
-        self.quantidade = 0 # guarda o total de clientes cadastrados.
+        self.inicio = None 
+        self.fim = None 
+        self.quantidade = 0 
 
     # 1. CADASTRAR CLIENTE
     def cadastrar(self, nome, cpf, telefone, animal, especie):
